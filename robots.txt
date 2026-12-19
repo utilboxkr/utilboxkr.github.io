@@ -1,0 +1,5 @@
+# UtilBox KR
+User-agent: *
+Allow: /
+
+Sitemap: https://utilboxkr.github.io/sitemap.xml
