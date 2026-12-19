@@ -3,4 +3,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://utilboxkr.github.io/Utilboxkr-/alba-pay/sitemap.xml
+Sitemap: https://utilboxkr.github.io/alba-pay/sitemap.xml
